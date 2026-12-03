@@ -12,6 +12,7 @@ import {
   lightHighlightStyle,
   lightTheme,
 } from '../editor/highlight'
+import { linkOpen } from '../editor/linkOpen'
 import { listKeyBindings } from '../editor/listEnter'
 import { pimuKeyBindings } from '../editor/shortcuts'
 import { taskToggle } from '../editor/taskToggle'
@@ -87,6 +88,7 @@ export default function Editor({
 
           markdown({ base: markdownLanguage, addKeymap: false }),
           taskToggle,
+          linkOpen,
 
           baseTheme,
           appearance.of(appearanceFor(isDarkRef.current)),

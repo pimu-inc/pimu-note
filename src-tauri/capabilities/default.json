@@ -23,6 +23,8 @@
     "dialog:allow-message",
     "dialog:allow-confirm",
     "store:default",
+    "opener:allow-open-url",
+    "opener:allow-default-urls",
     "fs:allow-read-text-file",
     "fs:allow-write-text-file",
     "fs:allow-read-dir",
